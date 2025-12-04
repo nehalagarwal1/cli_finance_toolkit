@@ -16,6 +16,10 @@ def calc_emi(p, annual_rate, years):
     emi = (p * monthly_rate * (1 + monthly_rate) ** months) / ((1 + monthly_rate) ** months - 1)
     return emi
 
+def calc_sip(p,r,n):
+    r=r/100
+    fv = p *(((1+r) ** n - 1)/r)*(1+r)
+    return fv
 
 # ------------------ Input Validation ------------------
 
@@ -53,6 +57,12 @@ def emi_screen():
     t = get_positive_input("Enter loan tenure (years): ")
     print("Your EMI is Rs.", calc_emi(p, r, t))
 
+def sip_screen():
+    print("\n--- SIP Calculator ---")
+    p = get_positive_input("Enter monthly investment: ")
+    r = get_positive_input("Enter monthly interest rate (%): ")
+    n = get_positive_input("Enter number of months: ")
+    print("Your SIP is Rs.", calc_sip(p,r,n))
 
 # ------------------ Menu ------------------
 
@@ -61,14 +71,15 @@ def main_menu():
     print("1. Simple Interest")
     print("2. Compound Interest")
     print("3. EMI Calculator")
-    print("4. Exit")
+    print("4. SIP Calculator")
+    print("5. Exit")
 
 
 # ------------------ Entry Point ------------------
 
 while True:
     main_menu()
-    choice = input("Choose an option (1/2/3/4): ")
+    choice = input("Choose an option (1/2/3/4/5): ")
 
     if choice == "1":
         simple_interest_screen()
@@ -77,6 +88,8 @@ while True:
     elif choice == "3":
         emi_screen()
     elif choice == "4":
+        sip_screen()    
+    elif choice == "5":
         print("Exiting... Thank you!")
         break
     else:
