@@ -1,0 +1,71 @@
+# 📌 Finance CLI Toolkit
+
+A command-line based **Financial Toolkit** with:
+
+- Simple Interest Calculator  
+- Compound Interest Calculator  
+- EMI Calculator  
+- SIP Calculator  
+
+This project helps beginners understand finance formulas using Python.
+
+---
+
+## 🚀 Features
+
+✔ Simple Interest  
+✔ Compound Interest  
+✔ EMI (Loan)  
+✔ SIP (Investment)  
+✔ Clean menu-driven CLI  
+✔ Input validation  
+
+---
+
+## 📂 Project Structure
+
+finance-cli-toolkit/
+│
+├── main.py
+├── README.md
+│
+├── calculators/
+│ ├── init.py
+│ ├── simple_interest.py
+│ ├── compound_interest.py
+│ ├── emi.py
+│ └── sip.py
+│
+└── utils/
+├── init.py
+└── input_validation.py
+
+
+---
+
+## ▶️ Run the project
+
+---
+
+## 🧠 Formula Summary
+
+### Simple Interest  
+**SI = (P × R × T) / 100**
+
+### Compound Interest  
+**A = P × (1 + r/n)^(n × t)**  
+**CI = A – P**
+
+### EMI  
+Monthly rate: r / (12 × 100)  
+Formula used directly in code.
+
+### SIP  
+r = monthly rate (decimal)  
+**FV = P × [((1+r)^n – 1) / r] × (1+r)**
+
+---
+
+## 🤝 Contribute  
+Suggestions and improvements welcome!
+
